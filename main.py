@@ -10,6 +10,10 @@ app.mount("/static", StaticFiles(directory="static"), name="static")
 async def read_root():
     return FileResponse("templates/login_template.html")
 
+@app.get("/signup")
+async def signup_page():
+    return FileResponse("templates/signup_template.html")
+
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)

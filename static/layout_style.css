@@ -1,0 +1,110 @@
+/* ========================================
+   기본 리셋
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   레이아웃
+   ======================================== */
+body {
+    font-family: var(--font-primary);
+    background-color: var(--white-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.page-header {
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.content-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.divider {
+    width: 100%;
+    border: none;
+    border-top: 1px solid var(--gray-color);
+    margin: 0;
+}
+
+/* ========================================
+   텍스트 요소
+   ======================================== */
+.main-title {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-32);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    margin-bottom: 20px;
+}
+
+.login-title {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-label {
+    display: block;
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-15);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    margin-bottom: 8px;
+}
+
+/* ========================================
+   폼 요소
+   ======================================== */
+.login-form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px;
+    font-family: var(--font-primary);
+    font-size: var(--font-size-14);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    border: 1px solid var(--gray-color);
+    border-radius: 4px;
+    background-color: var(--white-color);
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--action-color);
+}
+
+

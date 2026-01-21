@@ -1,0 +1,43 @@
+/* 텍스트 스타일 정의 */
+.main-title {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-32);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    margin-bottom: 20px;
+}
+
+.login-title {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-label {
+    display: block;
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-15);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    margin-bottom: 8px;
+}
+
+.error-message {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-14);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--red-color);
+    margin-top: 4px;
+}
+

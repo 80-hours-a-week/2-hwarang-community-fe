@@ -11,15 +11,15 @@
  * @param {number} data.view_count      조회수
  * @param {string} data.create_at       작성일
  * @param {string} data.user_nickname   작성자 닉네임
- * @param {Object} [options]            옵션
- * @param {number} [options.width]      가로 크기 (픽셀)
- * @param {number} [options.height]     세로 크기 (픽셀)
+ * @param {Object} options              옵션 (필수)
+ * @param {number} options.width        가로 크기 (픽셀, 필수)
+ * @param {number} options.height       세로 크기 (픽셀, 필수)
  * @returns {string}                    HTML 문자열
  */
 
-function PostItem(data, options = {}) {
-    const widthStyle = options?.width ? `width: ${options.width}px;` : '';
-    const heightStyle = options?.height ? `height: ${options.height}px;` : '';
+function PostItem(data, options) {
+    const widthStyle = `width: ${options.width}px;`;
+    const heightStyle = `height: ${options.height}px;`;
 
     return `
         <div class="post-item" style="${widthStyle} ${heightStyle}">

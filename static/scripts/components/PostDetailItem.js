@@ -13,15 +13,15 @@
  * @param {number} data.like_count      좋아요 수
  * @param {number} data.view_count      조회수
  * @param {number} data.comment_count   댓글 수
- * @param {Object} [options]            옵션
- * @param {number} [options.width]      가로 크기 (픽셀)
- * @param {number} [options.height]     세로 크기 (픽셀)
+ * @param {Object} options              옵션 (필수)
+ * @param {number} options.width        가로 크기 (픽셀, 필수)
+ * @param {number} options.height       세로 크기 (픽셀, 필수)
  * @returns {string}                    HTML 문자열
  */
 
-function PostDetailItem(data, options = {}) {
-    const widthStyle = options?.width ? `width: ${options.width}px;` : '';
-    const heightStyle = options?.height ? `height: ${options.height}px;` : '';
+function PostDetailItem(data, options) {
+    const widthStyle = `width: ${options.width}px;`;
+    const heightStyle = `height: ${options.height}px;`;
 
     return `
         <div class="post-detail-item" style="${widthStyle} ${heightStyle}">

@@ -15,10 +15,13 @@ function CommentItem(data) {
     return `
         <div class="comment-item">
         
-            <!-- 상단: 작성자 닉네임 + 작성일 -->
+            <!-- 첫 줄: 작성자 닉네임 + 작성일 -->
             <div class="comment-header">
-                <span class="author">${data.user_nickname}</span>
-                <span class="date">${data.create_at}</span>
+                <div class="profile-image"></div>
+                <div class="user-text">
+                    <span class="user-nickname">${data.user_nickname}</span>
+                    <span class="date">${data.create_at}</span>
+                </div>
             </div>
             
             <!-- 하단: 내용 -->

@@ -50,12 +50,6 @@
     color: var(--gray-color);
 }
 
-/* 구분선 */
-.post-item .divider {
-    margin: 0;
-    border: 0;
-    border-top: 1px solid var(--black-color-16);
-}
 
 /* 하단 영역 */
 .post-item-bottom {

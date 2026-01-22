@@ -2,6 +2,7 @@
 .post-detail-item {
     padding: 24px;
     border: 1px solid #e0e0e0;
+    box-sizing: border-box;
 }
 
 .post-detail-item .header {

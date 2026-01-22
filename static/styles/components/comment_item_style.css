@@ -2,6 +2,7 @@
 .comment-item {
     padding: 12px;
     border-bottom: 1px solid #f0f0f0;
+    box-sizing: border-box;
 }
 .comment-item .author {
     font-weight: 700;

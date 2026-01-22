@@ -1,5 +1,9 @@
 /**
  * 게시글 상세 아이템 HTML 생성 함수
+ *
+ * ⚠️ 사용 전 필수: HTML에 CSS 연결 필요
+ * <link rel="stylesheet" href="/static/styles/components/post_detail_item_style.css">
+ *
  * @param {Object} data                 인자
  * @param {string} data.title           제목
  * @param {string} data.user_nickname   작성자 닉네임
@@ -9,12 +13,18 @@
  * @param {number} data.like_count      좋아요 수
  * @param {number} data.view_count      조회수
  * @param {number} data.comment_count   댓글 수
+ * @param {Object} [options]            옵션
+ * @param {number} [options.width]      가로 크기 (픽셀)
+ * @param {number} [options.height]     세로 크기 (픽셀)
  * @returns {string}                    HTML 문자열
- **/
+ */
 
-function PostDetailItem(data) {
+function PostDetailItem(data, options = {}) {
+    const widthStyle = options?.width ? `width: ${options.width}px;` : '';
+    const heightStyle = options?.height ? `height: ${options.height}px;` : '';
+
     return `
-        <div class="post-detail-item">
+        <div class="post-detail-item" style="${widthStyle} ${heightStyle}">
             <h2 class="title">${data.title}</h2>
             <div class="meta">
                 <span class="author">By: ${data.user_nickname}</span>

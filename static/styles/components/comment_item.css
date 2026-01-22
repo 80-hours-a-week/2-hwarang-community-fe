@@ -1,0 +1,13 @@
+/* 댓글 아이템 스타일 */
+.comment-item {
+    padding: 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+.comment-item .author {
+    font-weight: 700;
+    font-size: 14px;
+}
+.comment-item .text {
+    margin-top: 4px;
+    font-size: 14px;
+}

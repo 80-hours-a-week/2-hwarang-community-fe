@@ -1,0 +1,8 @@
+/* 회원가입 페이지 스타일 */
+.signup-page {
+    max-width: 400px;
+    margin: 0 auto;
+}
+.signup-form {
+    padding: 24px;
+}

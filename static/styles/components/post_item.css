@@ -1,0 +1,16 @@
+/* 게시글 아이템 스타일 */
+.post-item {
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.post-item .title {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.post-item .content {
+    margin-top: 8px;
+    font-size: 14px;
+}

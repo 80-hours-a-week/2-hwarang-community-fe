@@ -1,0 +1,14 @@
+/* 게시글 상세 아이템 스타일 */
+.post-detail-item {
+    padding: 24px;
+    border: 1px solid #e0e0e0;
+}
+
+.post-detail-item .header {
+    margin-bottom: 16px;
+}
+
+.post-detail-item .body {
+    font-size: 16px;
+    line-height: 1.5;
+}

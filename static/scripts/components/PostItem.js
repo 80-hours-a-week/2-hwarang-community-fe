@@ -38,7 +38,7 @@ function PostItem(data) {
             
             <!-- 하단: 작성자 정보 -->
             <div class="post-item-bottom">
-                <span class="author">${data.user_nickname}</span>
+                ${data.user_nickname}
             </div>
             
         </div>

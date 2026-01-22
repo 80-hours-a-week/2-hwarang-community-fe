@@ -1,14 +1,40 @@
 /* 댓글 아이템 스타일 */
 .comment-item {
-    padding: 12px;
-    border-bottom: 1px solid #f0f0f0;
+    padding: 12px 0;  /* 상하 12px, 좌우 0 (외부에서 관리) */
     box-sizing: border-box;
 }
-.comment-item .author {
-    font-weight: 700;
-    font-size: 14px;
+
+/* 상단 : 작성자 + 날짜 (가로 배치) */
+.comment-item .comment-header {
+    display: flex;
+    gap: 8px;  /* 작성자와 날짜 사이 간격 */
+    margin-bottom: 8px;
 }
-.comment-item .text {
-    margin-top: 4px;
-    font-size: 14px;
+
+.comment-item .author {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.comment-item .date {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--gray-color);
+}
+
+/* 하단 : 내용 */
+.comment-item .comment-content {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
 }

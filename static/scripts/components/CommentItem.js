@@ -8,23 +8,24 @@
  * @param {string} data.user_nickname   작성자 닉네임
  * @param {string} data.create_at       작성일
  * @param {string} data.content         내용
- * @param {Object} options              옵션 (필수)
- * @param {number} options.width        가로 크기 (픽셀, 필수)
- * @param {number} options.height       세로 크기 (픽셀, 필수)
  * @returns {string}                    HTML 문자열
  */
 
-function CommentItem(data, options) {
-    const widthStyle = `width: ${options.width}px;`;
-    const heightStyle = `height: ${options.height}px;`;
-
+function CommentItem(data) {
     return `
-        <div class="comment-item" style="${widthStyle} ${heightStyle}">
-            <div class="meta">
-                <span class="author">By: ${data.user_nickname}</span>
-                <span class="date">Posted on: ${data.create_at}</span>
+        <div class="comment-item">
+        
+            <!-- 상단: 작성자 닉네임 + 작성일 -->
+            <div class="comment-header">
+                <span class="author">${data.user_nickname}</span>
+                <span class="date">${data.create_at}</span>
             </div>
-            <div class="content">${data.content}</div>
+            
+            <!-- 하단: 내용 -->
+            <div class="comment-content">
+                ${data.content}
+            </div>
+            
         </div>
     `;
 }

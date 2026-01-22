@@ -11,26 +11,36 @@
  * @param {number} data.view_count      조회수
  * @param {string} data.create_at       작성일
  * @param {string} data.user_nickname   작성자 닉네임
- * @param {Object} options              옵션 (필수)
- * @param {number} options.width        가로 크기 (픽셀, 필수)
- * @param {number} options.height       세로 크기 (픽셀, 필수)
  * @returns {string}                    HTML 문자열
  */
 
-function PostItem(data, options) {
-    const widthStyle = `width: ${options.width}px;`;
-    const heightStyle = `height: ${options.height}px;`;
-
+function PostItem(data) {
     return `
-        <div class="post-item" style="${widthStyle} ${heightStyle}">
-            <div class="title">${data.title}</div>
-            <div class="meta">
-                <span class="likes">Likes: ${data.like_count}</span>
-                <span class="comments">Comments: ${data.comment_count}</span>
-                <span class="views">Views: ${data.view_count}</span>
-                <span class="date">Posted on: ${data.create_at}</span>
-                <span class="author">By: ${data.user_nickname}</span>
+        <div class="post-item">
+        
+            <!-- 상단: 제목, 메타 정보 -->
+            <div class="post-item-top">
+                <div class="title">${data.title}</div>
+                <div class="meta-row">
+                    <div class="meta-left">
+                        <span class="likes">좋아요 ${data.like_count}</span>
+                        <span class="comments">댓글 ${data.comment_count}</span>
+                        <span class="views">조회수 ${data.view_count}</span>
+                    </div>
+                    <div class="meta-right">
+                        <span class="date">${data.create_at}</span>
+                    </div>
+                </div>
             </div>
+            
+            <!-- 구분선 -->
+            <hr class="divider">
+            
+            <!-- 하단: 작성자 정보 -->
+            <div class="post-item-bottom">
+                <span class="author">${data.user_nickname}</span>
+            </div>
+            
         </div>
     `;
 }

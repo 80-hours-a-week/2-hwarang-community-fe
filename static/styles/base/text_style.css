@@ -1,6 +1,6 @@
 /* 텍스트 스타일 정의 */
 .main-title {
-    font-family: var(--font-primary);
+    font-family: var(--font-primary), serif;
     font-weight: var(--font-weight-regular);
     font-size: var(--font-size-32);
     line-height: var(--line-height-130);
@@ -10,7 +10,7 @@
 }
 
 .login-title {
-    font-family: var(--font-primary);
+    font-family: var(--font-primary), serif;
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-32);
     line-height: var(--line-height-130);
@@ -22,7 +22,7 @@
 
 .form-label {
     display: block;
-    font-family: var(--font-primary);
+    font-family: var(--font-primary), serif;
     font-weight: var(--font-weight-regular);
     font-size: var(--font-size-15);
     line-height: var(--line-height-150);
@@ -32,7 +32,7 @@
 }
 
 .error-message {
-    font-family: var(--font-primary);
+    font-family: var(--font-primary), serif;
     font-weight: var(--font-weight-regular);
     font-size: var(--font-size-14);
     line-height: var(--line-height-150);

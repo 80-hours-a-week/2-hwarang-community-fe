@@ -12,7 +12,7 @@
    ======================================== */
 body {
     font-family: var(--font-primary), serif;
-    background-color: var(--white-color);
+    background-color: var(--gray-color-background);
     display: flex;
     flex-direction: column;
     align-items: center;

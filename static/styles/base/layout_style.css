@@ -40,7 +40,12 @@ body {
     width: 100%;
     margin: 0;
     border: none;
-    border-top: 1px solid var(--gray-color);
+    border-top: var(--divider-width) solid var(--gray-color);
+}
+
+/* 게시글 상세용 구분선 */
+.post-detail-item .divider {
+    margin: 32px 0;
 }
 
 /* 프로필 이미지 (공통) */
@@ -52,40 +57,6 @@ body {
     flex-shrink: 0;
 }
 
-/* ========================================
-   텍스트 요소
-   ======================================== */
-.main-title {
-    font-family: var(--font-primary), serif;
-    font-weight: var(--font-weight-regular);
-    font-size: var(--font-size-32);
-    line-height: var(--line-height-130);
-    letter-spacing: var(--letter-spacing);
-    color: var(--black-color);
-    margin-bottom: 20px;
-}
-
-.login-title {
-    font-family: var(--font-primary), serif;
-    font-weight: var(--font-weight-bold);
-    font-size: var(--font-size-32);
-    line-height: var(--line-height-130);
-    letter-spacing: var(--letter-spacing);
-    color: var(--black-color);
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.form-label {
-    display: block;
-    font-family: var(--font-primary), serif;
-    font-weight: var(--font-weight-regular);
-    font-size: var(--font-size-15);
-    line-height: var(--line-height-150);
-    letter-spacing: var(--letter-spacing);
-    color: var(--black-color);
-    margin-bottom: 8px;
-}
 
 /* ========================================
    폼 요소

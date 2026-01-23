@@ -21,6 +21,7 @@ function PostItem(data) {
             <!-- 상단: 제목, 메타 정보 -->
             <div class="post-item-top">
                 <div class="title">${data.title}</div>
+                <div class="spacer-10"></div>
                 <div class="meta-row">
                     <div class="meta-left">
                         <span class="likes">좋아요 ${data.like_count}</span>

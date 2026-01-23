@@ -23,6 +23,7 @@ function CommentItem(data) {
                     <span class="date">${data.create_at}</span>
                 </div>
             </div>
+            <div class="spacer-8"></div>
             
             <!-- 하단: 내용 -->
             <div class="comment-content">

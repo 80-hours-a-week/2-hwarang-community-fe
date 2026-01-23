@@ -17,10 +17,18 @@
  */
 
 function PostDetailItem(data) {
-    return `
+    // 이미지 섹션 HTML 생성 (이미지 URL이 있을 때만)
+    const imageSection = data.post_image_url ? `
+        <div class="post-image">
+            <img src="${data.post_image_url}" alt="게시글 이미지" id="post-detail-image-${Date.now()}">
+        </div>
+    ` : '';
+
+    const html = `
         <div class="post-detail-item">
             <!-- 1. 제목 -->
             <h2 class="title">${data.title}</h2>
+            <div class="spacer-16"></div>
             
             <!-- 2. (작성자+작성일) + (수정버튼+삭제버튼) 양 끝 -->
             <div class="header-row">
@@ -35,17 +43,18 @@ function PostDetailItem(data) {
                     <button class="btn-edit">수정</button>
                     <button class="btn-delete">삭제</button>
                 </div>
+            <div class="spacer-16"></div>
             </div>
             
             <!-- 3. 구분선 -->
             <hr class="divider">
             
+            ${imageSection ? '<div class="spacer-16"></div>' : ''}
             <!-- 4. 게시글 이미지 -->
-            <div class="post-image">
-                <img src="${data.post_image_url}" alt="게시글 이미지">
-            </div>
+            ${imageSection}
             
             <!-- 5. 내용 -->
+            <div class="spacer-24"></div>
             <div class="content">
                 ${data.content}
             </div>
@@ -53,9 +62,19 @@ function PostDetailItem(data) {
             <!-- 6. 좋아요수/조회수/댓글수 사각형 중앙 -->
             <div class="stats-container">
                 <div class="stats">
-                    <span class="likes">좋아요 ${data.like_count}</span>
-                    <span class="views">조회수 ${data.view_count}</span>
-                    <span class="comments">댓글 ${data.comment_count}</span>
+                    <div class="stat-item likes">
+                        <span class="stat-value">${data.like_count}</span>
+                        <span class="stat-label">좋아요</span>
+                    </div>
+                    <div class="stat-item views">
+                        <span class="stat-value">${data.view_count}</span>
+                        <span class="stat-label">조회수</span>
+                    </div>
+                    <div class="stat-item comments">
+                        <span class="stat-value">${data.comment_count}</span>
+            <div class="spacer-16"></div>
+                        <span class="stat-label">댓글</span>
+                    </div>
                 </div>
             </div>
             
@@ -63,4 +82,21 @@ function PostDetailItem(data) {
             <hr class="divider">
         </div>
     `;
+
+    // 이미지 로드 에러 처리를 위한 이벤트 리스너 등록
+    if (data.post_image_url) {
+        setTimeout(() => {
+            const img = document.querySelector('.post-image img');
+            if (img) {
+                img.addEventListener('error', function() {
+                    const parent = this.parentElement;
+                    if (parent) {
+                        parent.style.display = 'none';
+                    }
+                });
+            }
+        }, 0);
+    }
+
+    return html;
 }

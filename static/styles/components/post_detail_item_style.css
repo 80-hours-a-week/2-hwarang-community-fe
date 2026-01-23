@@ -1,4 +1,4 @@
-/* 게시글 상세 아이템 스타일 */
+/* 게시글 상세 아이템 스타일 - 컴포넌트 전용 */
 .post-detail-item {
     padding: 24px;
     box-sizing: border-box;
@@ -24,18 +24,18 @@
     margin-bottom: 16px;
 }
 
-.post-detail-item .user-info {
+.post-detail-item .header-row .user-info {
     display: flex;
     gap: 12px;
     align-items: center;
 }
 
-.post-detail-item .user-text {
+.post-detail-item .header-row .user-text {
     display: flex;
     gap: 8px;
 }
 
-.post-detail-item .user-nickname {
+.post-detail-item .header-row .user-nickname {
     font-family: var(--font-primary), serif;
     font-size: var(--font-size-14);
     font-weight: var(--font-weight-bold);
@@ -44,7 +44,7 @@
     color: var(--black-color);
 }
 
-.post-detail-item .date {
+.post-detail-item .header-row .date {
     font-family: var(--font-primary), serif;
     font-size: var(--font-size-14);
     font-weight: var(--font-weight-regular);
@@ -53,13 +53,13 @@
     color: var(--gray-color);
 }
 
-.post-detail-item .action-buttons {
+.post-detail-item .header-row .action-buttons {
     display: flex;
     gap: 8px;
 }
 
-.post-detail-item .btn-edit,
-.post-detail-item .btn-delete {
+.post-detail-item .action-buttons .btn-edit,
+.post-detail-item .action-buttons .btn-delete {
     padding: 8px 16px;
     font-family: var(--font-primary), serif;
     font-size: var(--font-size-14);
@@ -73,8 +73,8 @@
     cursor: pointer;
 }
 
-.post-detail-item .btn-edit:hover,
-.post-detail-item .btn-delete:hover {
+.post-detail-item .action-buttons .btn-edit:hover,
+.post-detail-item .action-buttons .btn-delete:hover {
     background: var(--gray-color);
 }
 
@@ -109,7 +109,7 @@
     margin-bottom: 16px;
 }
 
-.post-detail-item .stats {
+.post-detail-item .stats-container .stats {
     display: flex;
     gap: 24px;
     padding: 16px 24px;
@@ -118,7 +118,7 @@
     background: var(--white-color);
 }
 
-.post-detail-item .stats span {
+.post-detail-item .stats-container .stats span {
     font-family: var(--font-primary), serif;
     font-size: var(--font-size-14);
     font-weight: var(--font-weight-regular);

@@ -1,4 +1,4 @@
-/* 댓글 아이템 스타일 */
+/* 댓글 아이템 스타일 - 컴포넌트 전용 */
 .comment-item {
     padding: 12px 0;  /* 상하 12px, 좌우 0 (외부에서 관리) */
     box-sizing: border-box;
@@ -12,12 +12,12 @@
     align-items: center;
 }
 
-.comment-item .user-text {
+.comment-item .comment-header .user-text {
     display: flex;
     gap: 8px;
 }
 
-.comment-item .user-nickname {
+.comment-item .comment-header .user-nickname {
     font-family: var(--font-primary), serif;
     font-size: var(--font-size-14);
     font-weight: var(--font-weight-bold);
@@ -26,7 +26,7 @@
     color: var(--black-color);
 }
 
-.comment-item .date {
+.comment-item .comment-header .date {
     font-family: var(--font-primary), serif;
     font-size: var(--font-size-14);
     font-weight: var(--font-weight-regular);

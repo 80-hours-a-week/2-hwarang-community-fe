@@ -1,0 +1,44 @@
+/* 게시글 목록 페이지 전용 스타일 */
+
+.post-list-wrapper {
+    width: 100%;
+    max-width: 600px;
+    padding: 40px 20px;
+    margin: 0 auto;
+}
+
+/* 게시글 작성 버튼 컨테이너 */
+.create-button-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-create-post {
+    width: 138px;
+    height: 39px;
+    background-color: var(--action-color);
+    border: none;
+    border-radius: var(--border-radius-default);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-create-post:hover {
+    opacity: 0.9;
+}
+
+/* 게시글 목록 컨테이너 */
+.post-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* 게시글 목록 페이지의 게시글 아이템 너비 조정 */
+.post-list-container .post-item {
+    width: 100%;
+    max-width: 100%;
+}
+

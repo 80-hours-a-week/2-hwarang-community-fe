@@ -1,0 +1,57 @@
+/* 게시글 상세 페이지 전용 스타일 */
+
+.post-detail-wrapper {
+    width: 100%;
+    max-width: 600px;
+    padding: 40px 20px;
+    margin: 0 auto;
+}
+
+/* 댓글 작성 입력창 섹션 */
+.comment-input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.comment-textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 16px;
+    border: var(--divider-width) solid var(--gray-color);
+    border-radius: var(--border-radius-default);
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.comment-textarea:focus {
+    outline: none;
+    border-color: var(--action-color);
+}
+
+.btn-comment-submit {
+    width: 138px;
+    height: 39px;
+    align-self: flex-end;
+    background-color: var(--action-color);
+    border: none;
+    border-radius: var(--border-radius-default);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-comment-submit:hover {
+    opacity: 0.9;
+}
+
+
+.comment-list-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.comment-list-container .comment-item:last-child {
+    border-bottom: none;
+}

@@ -38,7 +38,8 @@ function PostItem(data) {
             
             <!-- 하단: 작성자 정보 -->
             <div class="post-item-bottom">
-                ${data.user_nickname}
+                <div class="profile-image"></div>
+                <span class="user-nickname">${data.user_nickname}</span>
             </div>
             
         </div>

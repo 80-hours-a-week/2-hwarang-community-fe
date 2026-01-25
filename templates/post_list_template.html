@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title>게시글 목록</title>
+    <link rel="stylesheet" href="/static/styles/base/color_style.css">
+    <link rel="stylesheet" href="/static/styles/base/font_style.css">
+    <link rel="stylesheet" href="/static/styles/base/size_style.css">
+    <link rel="stylesheet" href="/static/styles/base/layout_style.css">
+    <link rel="stylesheet" href="/static/styles/base/text_style.css">
+    <link rel="stylesheet" href="/static/styles/components/button_style.css">
+    <link rel="stylesheet" href="/static/styles/components/post_item_style.css">
+    <link rel="stylesheet" href="/static/styles/pages/post_list_style.css">
+    <script src="/static/scripts/components/Header.js"></script>
+    <script src="/static/scripts/components/PostItem.js"></script>
+    <script src="/static/scripts/pages/post_list.js"></script>
+</head>
+
+<body>
+
+<!-- 화면 최상단 영역 -->
+<div id="header-container"></div>
+
+<!-- 화면 중앙 영역 -->
+<div class="post-list-wrapper">
+    <!-- 안내 텍스트 -->
+    <div class="welcome-text">안녕하세요,<br>아무 말 대잔치 <span class="bold">게시판</span> 입니다</div>
+    <div class="spacer-32"></div>
+
+    <!-- 게시글 작성 버튼 -->
+    <div class="create-button-container">
+        <button class="btn btn-create-post">게시글 작성</button>
+    </div>
+    <div class="spacer-24"></div>
+
+    <!-- 게시글 목록 -->
+    <div id="post-list-container" class="post-list-container"></div>
+
+    <!-- 로딩 인디케이터 -->
+    <div id="loading-indicator" class="loading-indicator" style="display: none;">
+        로딩 중...
+    </div>
+</div>
+
+</body>
+</html>

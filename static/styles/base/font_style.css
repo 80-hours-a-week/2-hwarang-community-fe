@@ -1,0 +1,30 @@
+/* 폰트 스타일 */
+
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+
+/* 폰트 스타일 정의 */
+:root {
+    /* 폰트 패밀리 */
+    --font-primary: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+    /* 폰트 크기 */
+    --font-size-32: 32px;
+    --font-size-24: 24px;
+    --font-size-20: 20px;
+    --font-size-16: 16px;
+    --font-size-15: 15px;
+    --font-size-14: 14px;
+
+    /* 폰트 굵기 */
+    --font-weight-regular: 400;
+    --font-weight-bold: 700;
+
+    /* 행간 */
+    --line-height-100: 1.0;
+    --line-height-130: 1.3;
+    --line-height-150: 1.5;
+
+    /* 자간 */
+    --letter-spacing: 0;
+}

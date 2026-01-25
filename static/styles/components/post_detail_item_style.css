@@ -1,0 +1,85 @@
+/* 게시글 상세 아이템 컴포넌트 스타일 */
+
+.post-detail-item {
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+/* 2. (작성자+작성일) + (수정+삭제) 양 끝 */
+.post-detail-item .header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post-detail-item .header-row .user-info {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.post-detail-item .header-row .user-text {
+    display: flex;
+    gap: 8px;
+}
+
+.post-detail-item .header-row .action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.post-detail-item .action-buttons .btn-edit,
+.post-detail-item .action-buttons .btn-delete {
+    width: 50px;
+    height: 27px;
+    border: 1px solid var(--action-color);
+    border-radius: 4px;
+    background: var(--white-color);
+    cursor: pointer;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.post-detail-item .action-buttons .btn-edit:hover,
+.post-detail-item .action-buttons .btn-delete:hover {
+    background: var(--gray-color);
+}
+
+/* 4. 게시글 이미지 */
+.post-detail-item .post-image {
+    text-align: center;
+}
+
+.post-detail-item .post-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* 6. 좋아요수/조회수/댓글수 각각 독립적인 박스 */
+.post-detail-item .stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.post-detail-item .stats-container .stats {
+    display: flex;
+    gap: 12px;
+}
+
+.post-detail-item .stats-container .stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: 116px;
+    height: 77px;
+    border-radius: var(--radius-16);
+    background: var(--gray-color);
+    box-sizing: border-box;
+}
+

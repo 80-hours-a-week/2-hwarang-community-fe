@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title>게시글 작성</title>
+    <link rel="stylesheet" href="/static/styles/base/color_style.css">
+    <link rel="stylesheet" href="/static/styles/base/font_style.css">
+    <link rel="stylesheet" href="/static/styles/base/size_style.css">
+    <link rel="stylesheet" href="/static/styles/base/layout_style.css">
+    <link rel="stylesheet" href="/static/styles/base/text_style.css">
+    <link rel="stylesheet" href="/static/styles/components/button_style.css">
+    <link rel="stylesheet" href="/static/styles/components/file_input_button_style.css">
+    <link rel="stylesheet" href="/static/styles/components/action_button_style.css">
+    <link rel="stylesheet" href="/static/styles/pages/post_form_style.css">
+    <script src="/static/scripts/components/Header.js"></script>
+    <script src="/static/scripts/components/FileInputButton.js"></script>
+    <script src="/static/scripts/components/ActionButton.js"></script>
+    <script src="/static/scripts/pages/post_form.js"></script>
+</head>
+
+<body>
+
+<!-- 화면 최상단 영역 -->
+<div id="header-container"></div>
+
+<!-- 화면 중앙 영역 -->
+<div class="content-wrapper">
+    <h2 class="page-title">게시글 추가</h2>
+    <div class="spacer-40"></div>
+
+    <form id="post-form" class="post-form">
+        <!-- 제목 -->
+        <div class="form-group">
+            <label for="title" class="form-label">제목</label>
+            <div class="spacer-8"></div>
+            <input type="text" id="title" name="title" class="form-input" required>
+        </div>
+
+        <!-- 내용 -->
+        <div class="form-group">
+            <label for="content" class="form-label">내용</label>
+            <div class="spacer-8"></div>
+            <textarea id="content" name="content" class="form-textarea" rows="10" required></textarea>
+        </div>
+
+        <!-- 이미지 -->
+        <div class="form-group">
+            <label class="form-label">이미지</label>
+            <div class="spacer-8"></div>
+            <div id="file-input-container"></div>
+        </div>
+
+        <div class="spacer-40"></div>
+
+        <!-- 완료 버튼 -->
+        <div id="submit-button-container"></div>
+    </form>
+</div>
+
+</body>
+</html>

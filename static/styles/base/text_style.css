@@ -1,0 +1,304 @@
+/* 텍스트 스타일 */
+
+/* ========================================
+   공통 텍스트 스타일
+   ======================================== */
+
+.main-title {
+    font-family: var(--font-primary), serif;
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-32);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.login-title {
+    font-family: var(--font-primary), serif;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    text-align: center;
+}
+
+.form-label {
+    display: block;
+    font-family: var(--font-primary), serif;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-16);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.error-message {
+    font-family: var(--font-primary), serif;
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-14);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--red-color);
+}
+
+/* ========================================
+   게시글 목록 페이지 텍스트
+   ======================================== */
+
+.welcome-text {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-24);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    text-align: center;
+}
+
+.welcome-text .bold {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-24);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.btn-create-post {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--white-color);
+}
+
+.loading-indicator {
+    text-align: center;
+    padding: 20px;
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--gray-color);
+}
+
+/* ========================================
+   게시글 아이템 컴포넌트 텍스트
+   ======================================== */
+
+.post-item .title {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-24);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    text-align: left;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+.post-item .meta-row {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-item .meta-row .meta-left {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-item .meta-row .meta-left span {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-item .meta-row .meta-right {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-item .meta-row .meta-right .date {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-item-bottom .user-nickname {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+/* ========================================
+   게시글 상세 컴포넌트 텍스트
+   ======================================== */
+
+.post-detail-item .title {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-32);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    text-align: left;
+}
+
+.post-detail-item .header-row .user-nickname {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-detail-item .header-row .date {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-detail-item .action-buttons .btn-edit,
+.post-detail-item .action-buttons .btn-delete {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-detail-item .content {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+.post-detail-item .stat-item .stat-value {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.post-detail-item .stat-item .stat-label {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+/* ========================================
+   댓글 컴포넌트 텍스트
+   ======================================== */
+
+.comment-item .comment-header .user-nickname {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.comment-item .comment-header .date {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.comment-item .comment-content {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+/* ========================================
+   게시글 상세 페이지 텍스트
+   ======================================== */
+
+.comment-textarea {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+
+.comment-textarea::placeholder {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--gray-color);
+}
+
+.btn-comment-submit {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--white-color);
+}
+
+.comment-list-title {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-24);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+}
+

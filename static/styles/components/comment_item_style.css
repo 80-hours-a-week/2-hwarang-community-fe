@@ -1,0 +1,19 @@
+/* 댓글 아이템 컴포넌트 스타일 */
+
+.comment-item {
+    padding: 12px 0;  /* 상하 12px, 좌우 0 (외부에서 관리) */
+    box-sizing: border-box;
+}
+
+/* 첫 줄: 작성자 + 날짜 (가로 배치) */
+.comment-item .comment-header {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.comment-item .comment-header .user-text {
+    display: flex;
+    gap: 8px;
+}
+

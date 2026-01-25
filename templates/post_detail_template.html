@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="/static/styles/components/post_detail_item_style.css">
     <link rel="stylesheet" href="/static/styles/components/comment_item_style.css">
     <link rel="stylesheet" href="/static/styles/pages/post_detail_style.css">
+    <script src="/static/scripts/components/Header.js"></script>
     <script src="/static/scripts/components/PostDetailItem.js"></script>
     <script src="/static/scripts/components/CommentItem.js"></script>
     <script src="/static/scripts/pages/post_detail.js"></script>
@@ -21,10 +22,7 @@
 <body>
 
 <!-- 화면 최상단 영역 -->
-<header class="page-header">
-    <h1 class="main-title">아무말 대잔치</h1>
-    <hr class="divider">
-</header>
+<div id="header-container"></div>
 
 <!-- 화면 중앙 영역 -->
 <div class="post-detail-wrapper">
@@ -35,15 +33,14 @@
 
     <!-- 댓글 작성 입력창 -->
     <div class="comment-input-section">
+        <label for="comment-textarea"></label>
         <textarea id="comment-textarea" class="comment-textarea" placeholder="댓글을 입력하세요"></textarea>
         <button id="comment-submit-btn" class="btn btn-comment-submit">댓글 작성</button>
     </div>
-    <div class="spacer-40"></div>
 
     <!-- 댓글 목록 -->
     <div class="comment-list-section">
-        <h2 class="comment-list-title">댓글</h2>
-        <div class="spacer-24"></div>
+        <div class="spacer-32"></div>
         <div id="comment-list-container" class="comment-list-container">
         </div>
     </div>

@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="/static/styles/components/button_style.css">
     <link rel="stylesheet" href="/static/styles/components/post_item_style.css">
     <link rel="stylesheet" href="/static/styles/pages/post_list_style.css">
+    <script src="/static/scripts/components/Header.js"></script>
     <script src="/static/scripts/components/PostItem.js"></script>
     <script src="/static/scripts/pages/post_list.js"></script>
 </head>
@@ -19,10 +20,7 @@
 <body>
 
 <!-- 화면 최상단 영역 -->
-<header class="page-header">
-    <h1 class="main-title">아무말 대잔치</h1>
-    <hr class="divider">
-</header>
+<div id="header-container"></div>
 
 <!-- 화면 중앙 영역 -->
 <div class="post-list-wrapper">
@@ -37,9 +35,7 @@
     <div class="spacer-24"></div>
 
     <!-- 게시글 목록 -->
-    <div id="post-list-container" class="post-list-container">
-        <!-- 게시글 컴포넌트들이 동적으로 추가됩니다 -->
-    </div>
+    <div id="post-list-container" class="post-list-container"></div>
 
     <!-- 로딩 인디케이터 -->
     <div id="loading-indicator" class="loading-indicator" style="display: none;">

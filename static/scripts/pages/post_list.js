@@ -4,6 +4,12 @@
 
 // 페이지 로드 시 실행
 document.addEventListener('DOMContentLoaded', function() {
+    // Header 렌더링
+    const headerContainer = document.getElementById('header-container');
+    if (headerContainer) {
+        headerContainer.innerHTML = Header();
+    }
+
     let currentPage = 1;
     let isLoading = false;
     let hasMorePosts = true;

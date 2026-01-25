@@ -3,6 +3,12 @@
  */
 
 document.addEventListener('DOMContentLoaded', function() {
+    // Header 렌더링
+    const headerContainer = document.getElementById('header-container');
+    if (headerContainer) {
+        headerContainer.innerHTML = Header();
+    }
+
     // 게시글 상세 데이터 로드
     loadPostDetail();
 

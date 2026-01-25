@@ -18,13 +18,17 @@ async def signup_page():
 async def post_list_page():
     return FileResponse("templates/post_list_template.html")
 
+@app.get("/posts/create")
+async def post_create_page():
+    return FileResponse("templates/post_form_template.html")
+
 @app.get("/posts/{post_id}")
 async def post_detail_page(post_id: int):
     return FileResponse("templates/post_detail_template.html")
 
-@app.get("/test")
-async def test_components():
-    return FileResponse("templates/test_components.html")
+@app.get("/posts/{post_id}/edit")
+async def post_edit_page(post_id: int):
+    return FileResponse("templates/post_edit_template.html")
 
 if __name__ == "__main__":
     import uvicorn

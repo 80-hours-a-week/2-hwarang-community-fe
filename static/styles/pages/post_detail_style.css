@@ -1,4 +1,4 @@
-/* 게시글 상세 페이지 전용 스타일 */
+/* 게시글 상세 페이지 스타일 */
 
 .post-detail-wrapper {
     width: 100%;
@@ -19,7 +19,7 @@
     min-height: 100px;
     padding: 16px;
     border: var(--divider-width) solid var(--gray-color);
-    border-radius: var(--border-radius-default);
+    border-radius: var(--radius-16);
     resize: vertical;
     box-sizing: border-box;
 }
@@ -35,7 +35,7 @@
     align-self: flex-end;
     background-color: var(--action-color);
     border: none;
-    border-radius: var(--border-radius-default);
+    border-radius: var(--radius-16);
     cursor: pointer;
     display: flex;
     align-items: center;

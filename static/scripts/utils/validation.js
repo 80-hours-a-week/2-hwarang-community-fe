@@ -1,4 +1,4 @@
-// 폼 유효성 검사
+/* 폼 유효성 검사 유틸리티 */
 
 // 이메일 유효성 검사
 function validateEmail(email) {

@@ -1,4 +1,4 @@
-/* 텍스트 스타일 정의 */
+/* 텍스트 스타일 */
 
 /* ========================================
    공통 텍스트 스타일
@@ -26,9 +26,9 @@
 .form-label {
     display: block;
     font-family: var(--font-primary), serif;
-    font-weight: var(--font-weight-regular);
-    font-size: var(--font-size-15);
-    line-height: var(--line-height-150);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-16);
+    line-height: var(--line-height-130);
     letter-spacing: var(--letter-spacing);
     color: var(--black-color);
 }

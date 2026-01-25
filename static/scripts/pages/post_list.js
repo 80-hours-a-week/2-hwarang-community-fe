@@ -1,8 +1,5 @@
-/**
- * 게시글 목록 페이지 JavaScript
- */
+/* 게시글 목록 페이지 */
 
-// 페이지 로드 시 실행
 document.addEventListener('DOMContentLoaded', function() {
     // Header 렌더링
     const headerContainer = document.getElementById('header-container');

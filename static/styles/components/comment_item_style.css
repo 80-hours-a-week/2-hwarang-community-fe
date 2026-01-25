@@ -1,4 +1,5 @@
-/* 댓글 아이템 스타일 - 컴포넌트 전용 */
+/* 댓글 아이템 컴포넌트 스타일 */
+
 .comment-item {
     padding: 12px 0;  /* 상하 12px, 좌우 0 (외부에서 관리) */
     box-sizing: border-box;

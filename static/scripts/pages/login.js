@@ -1,5 +1,5 @@
-// 로그인 페이지 로직
-// 로그인 페이지 로직
+/* 로그인 페이지 */
+
 document.addEventListener('DOMContentLoaded', () => {
     // Header 렌더링
     const headerContainer = document.getElementById('header-container');

@@ -1,10 +1,12 @@
+/* 게시글 상세 아이템 컴포넌트 */
+
 /**
  * 게시글 상세 아이템 HTML 생성 함수
  *
  * ⚠️ 사용 전 필수: HTML에 CSS 연결 필요
  * <link rel="stylesheet" href="/static/styles/components/post_detail_item_style.css">
  *
- * @param {Object} data                 인자
+ * @param {Object} [data={}]            인자
  * @param {string} data.title           제목
  * @param {string} data.user_nickname   작성자 닉네임
  * @param {string} data.create_at       작성일
@@ -16,7 +18,7 @@
  * @returns {string}                    HTML 문자열
  */
 
-function PostDetailItem(data) {
+function PostDetailItem(data = {}) {
     // 이미지 섹션 HTML 생성 (이미지 URL이 있을 때만)
     const imageSection = data.post_image_url ? `
         <div class="post-image">

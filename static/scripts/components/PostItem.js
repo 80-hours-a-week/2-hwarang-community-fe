@@ -1,10 +1,12 @@
+/* 게시글 아이템 컴포넌트 */
+
 /**
  * 게시글 아이템 HTML 생성 함수
  *
  * ⚠️ 사용 전 필수: HTML에 CSS 연결 필요
  * <link rel="stylesheet" href="/static/styles/components/post_item_style.css">
  *
- * @param {Object} data                 인자
+ * @param {Object} [data={}]            인자
  * @param {string} data.title           제목
  * @param {number} data.like_count      좋아요 수
  * @param {number} data.comment_count   댓글 수
@@ -14,7 +16,7 @@
  * @returns {string}                    HTML 문자열
  */
 
-function PostItem(data) {
+function PostItem(data = {}) {
     return `
         <div class="post-item">
         

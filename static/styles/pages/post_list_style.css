@@ -1,4 +1,4 @@
-/* 게시글 목록 페이지 전용 스타일 */
+/* 게시글 목록 페이지 스타일 */
 
 .post-list-wrapper {
     width: 100%;
@@ -18,7 +18,7 @@
     height: 39px;
     background-color: var(--action-color);
     border: none;
-    border-radius: var(--border-radius-default);
+    border-radius: var(--radius-16);
     cursor: pointer;
     display: flex;
     align-items: center;

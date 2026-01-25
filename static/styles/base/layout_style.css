@@ -1,3 +1,5 @@
+/* 레이아웃 스타일 */
+
 /* ========================================
    기본 리셋
    ======================================== */
@@ -78,8 +80,8 @@ body {
     line-height: var(--line-height-150);
     letter-spacing: var(--letter-spacing);
     color: var(--black-color);
-    border: 1px solid var(--gray-color);
-    border-radius: 4px;
+    border: var(--divider-width) solid var(--gray-color);
+    border-radius: var(--radius-4);
     background-color: var(--white-color);
 }
 

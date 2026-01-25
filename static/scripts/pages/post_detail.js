@@ -1,6 +1,4 @@
-/**
- * 게시글 상세 페이지 JavaScript
- */
+/* 게시글 상세 페이지 */
 
 document.addEventListener('DOMContentLoaded', function() {
     // Header 렌더링
@@ -96,8 +94,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         const container = document.getElementById('comment-list-container');
         if (container) {
-            const commentsHTML = testComments.map(comment => CommentItem(comment)).join('');
-            container.innerHTML = commentsHTML;
+            container.innerHTML = testComments.map(comment => CommentItem(comment)).join('');
         }
     }
 

@@ -1,11 +1,13 @@
+/* 크기 스타일 */
+
 /* ========================================
    공통 크기 값 (모서리 반경, 구분선 굵기)
    ======================================== */
 
 :root {
     /* 모서리 반경 */
+    --radius-4: 4px;
     --radius-16: 16px;
-    --border-radius-default: 16px;
 
     /* 구분선 굵기 */
     --divider-width: 1px;
@@ -31,20 +33,12 @@
     height: 16px;
 }
 
-.spacer-20 {
-    height: 20px;
-}
-
 .spacer-24 {
     height: 24px;
 }
 
 .spacer-32 {
     height: 32px;
-}
-
-.spacer-36 {
-    height: 36px;
 }
 
 .spacer-40 {

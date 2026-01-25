@@ -1,6 +1,5 @@
-/* 게시글 상세 아이템 스타일 - 컴포넌트 전용 */
-/* ⚠️ 사용 전 필수: HTML에 CSS 연결 필요 */
-/* <link rel="stylesheet" href="/static/styles/base/size_style.css"> */
+/* 게시글 상세 아이템 컴포넌트 스타일 */
+
 .post-detail-item {
     padding: 24px;
     box-sizing: border-box;

@@ -14,6 +14,14 @@ async def read_root():
 async def signup_page():
     return FileResponse("templates/signup_template.html")
 
+@app.get("/user/edit")
+async def user_edit_page():
+    return FileResponse("templates/user_edit_template.html")
+
+@app.get("/user/password")
+async def password_edit_page():
+    return FileResponse("templates/password_edit_template.html")
+
 @app.get("/posts")
 async def post_list_page():
     return FileResponse("templates/post_list_template.html")
@@ -30,6 +38,10 @@ async def post_detail_page(post_id: int):
 async def post_edit_page(post_id: int):
     return FileResponse("templates/post_edit_template.html")
 
+@app.get("/test-connection")
+async def test_connection_page():
+    return FileResponse("templates/test_connection.html")
+
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="0.0.0.0", port=3000)

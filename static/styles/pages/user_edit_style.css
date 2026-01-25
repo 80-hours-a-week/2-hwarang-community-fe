@@ -1,0 +1,44 @@
+/* 회원정보 수정 페이지 스타일 */
+
+.page-title {
+    font-family: var(--font-primary), serif;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
+    line-height: var(--line-height-130);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    text-align: center;
+}
+
+.user-edit-form {
+    width: 100%;
+}
+
+.user-email-text {
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    padding: 12px 0;
+}
+
+.delete-account-btn {
+    width: 100%;
+    padding: 12px;
+    font-family: var(--font-primary), serif;
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-150);
+    letter-spacing: var(--letter-spacing);
+    color: var(--black-color);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.delete-account-btn:hover {
+    color: var(--gray-color);
+}

@@ -43,10 +43,10 @@ function PostDetailItem(data) {
                     <button class="btn-edit">수정</button>
                     <button class="btn-delete">삭제</button>
                 </div>
-            <div class="spacer-16"></div>
             </div>
             
             <!-- 3. 구분선 -->
+            <div class="spacer-24"></div>
             <hr class="divider">
             
             ${imageSection ? '<div class="spacer-16"></div>' : ''}
@@ -54,10 +54,10 @@ function PostDetailItem(data) {
             ${imageSection}
             
             <!-- 5. 내용 -->
-            <div class="spacer-24"></div>
             <div class="content">
                 ${data.content}
             </div>
+            <div class="spacer-32"></div>
             
             <!-- 6. 좋아요수/조회수/댓글수 사각형 중앙 -->
             <div class="stats-container">
@@ -72,13 +72,13 @@ function PostDetailItem(data) {
                     </div>
                     <div class="stat-item comments">
                         <span class="stat-value">${data.comment_count}</span>
-            <div class="spacer-16"></div>
                         <span class="stat-label">댓글</span>
                     </div>
                 </div>
             </div>
             
             <!-- 7. 구분선 -->
+            <div class="spacer-32"></div>
             <hr class="divider">
         </div>
     `;
